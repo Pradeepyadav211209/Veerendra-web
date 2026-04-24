@@ -1,0 +1,101 @@
+.about {
+  padding: 12rem 0;
+  background-color: var(--bg-color);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8rem;
+  align-items: center;
+  margin-bottom: 8rem;
+}
+
+.about-content h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 2.5rem;
+}
+
+.lead {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: rgba(26, 26, 26, 0.8);
+  margin-bottom: 4rem;
+}
+
+.stats {
+  display: flex;
+  gap: 4rem;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  color: var(--accent-color);
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(26, 26, 26, 0.5);
+}
+
+.about-image {
+  position: relative;
+}
+
+.image-stack {
+  position: relative;
+  height: 600px;
+}
+
+.main-img {
+  width: 100%;
+  height: 100%;
+  background: url('../assets/images/portrait.png') no-repeat center center;
+  background-size: cover;
+  border-radius: 2px;
+}
+
+.accent-box {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid var(--accent-color);
+  z-index: -1;
+}
+
+.philosophy {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding-top: 6rem;
+}
+
+.phil-card h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+}
+
+.phil-card p {
+  font-size: 1rem;
+  color: rgba(26, 26, 26, 0.6);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  .philosophy {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}

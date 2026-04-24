@@ -1,0 +1,125 @@
+.services {
+  padding: 10rem 0;
+  background-color: var(--white);
+}
+
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 8rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding-bottom: 4rem;
+}
+
+.services-header h2 {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+}
+
+.services-intro {
+  max-width: 500px;
+  font-size: 1.1rem;
+  color: rgba(26, 26, 26, 0.7);
+}
+
+.services-meta {
+  font-size: 1rem;
+  color: var(--accent-color);
+  letter-spacing: 0.1em;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12rem;
+}
+
+.service-card {
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+}
+
+.service-card.right {
+  flex-direction: row-reverse;
+}
+
+.service-info {
+  flex: 1;
+}
+
+.service-number {
+  font-size: 1.5rem;
+  color: var(--accent-color);
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.service-info h3 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-info p {
+  font-size: 1.1rem;
+  color: rgba(26, 26, 26, 0.8);
+  margin-bottom: 2.5rem;
+  max-width: 450px;
+}
+
+.explore-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  border-bottom: 1px solid var(--text-color);
+  padding-bottom: 0.5rem;
+}
+
+.explore-link:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.service-image {
+  flex: 1.2;
+  height: 600px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .service-card {
+    flex-direction: column !important;
+    gap: 3rem;
+  }
+  .service-image {
+    width: 100%;
+    height: 400px;
+  }
+  .services-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-header h2 {
+    font-size: 2.5rem;
+  }
+  .service-info h3 {
+    font-size: 2rem;
+  }
+}
